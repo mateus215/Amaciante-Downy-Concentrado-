@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    {
+      "source": "/amaciante-downy-concentrado-brisa-de-verao",
+      "destination": "/index.html"
+    }
+  ],
+  "outputDirectory": ".",
+  "framework": null
+}
